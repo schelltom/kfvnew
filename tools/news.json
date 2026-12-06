@@ -1,10 +1,13 @@
 [
  {
   "id": "451",
+  "slug": "erfolgreiche-mta-zwischenpruefung-in-mantel",
   "title": "Erfolgreiche MTA-Zwischenprüfung in Mantel",
+  "iso": "2026-11-27",
   "date": "27. November 2026",
   "cat": "MTA",
-  "hero": "/images/2026/MTA_ZP2_Mantel/img007_800px.jpeg",
+  "grp": "MTA",
+  "hero_local": "img/news/451/img007_800px.jpg",
   "blocks": [
    [
     "p",
@@ -48,11 +51,11 @@
    ],
    [
     "img",
-    "img/news/451/img005_800px.jpeg"
+    "img/news/451/img005_800px.jpg"
    ],
    [
     "img",
-    "img/news/451/img006_800px.jpeg"
+    "img/news/451/img006_800px.jpg"
    ],
    [
     "p",
@@ -62,15 +65,17 @@
     "p",
     "Bilder: Wolfgang Janner, FF Mantel und Michael Roith, KBM Ausbildung"
    ]
-  ],
-  "hero_local": "img/news/451/img007_800px.jpeg"
+  ]
  },
  {
   "id": "450",
+  "slug": "feuerwehr-unterstuetzt-grundschule-beim-brandschutz",
   "title": "Feuerwehr unterstützt Grundschule beim Brandschutz",
+  "iso": "2026-11-25",
   "date": "25. November 2026",
   "cat": "Brandschutzerziehung",
-  "hero": "/images/2026/ST_GS_Floss/img002_800px.png",
+  "grp": "Fachbereiche",
+  "hero_local": "img/news/450/img002_800px.jpg",
   "blocks": [
    [
     "p",
@@ -98,21 +103,23 @@
    ],
    [
     "img",
-    "img/news/450/img001_800px.png"
+    "img/news/450/img001_800px.jpg"
    ],
    [
     "p",
     "Text und Bilder: Hubert Witzl, FF Floß"
    ]
-  ],
-  "hero_local": "img/news/450/img002_800px.png"
+  ]
  },
  {
   "id": "449",
+  "slug": "2-grundseminar-be-ba-des-bfv-oberpfalz-in-amberg",
   "title": "2. Grundseminar BE/BA des BFV Oberpfalz in Amberg",
+  "iso": "2026-11-24",
   "date": "24. November 2026",
   "cat": "Seminar",
-  "hero": null,
+  "grp": "Fachbereiche",
+  "hero_local": null,
   "blocks": [
    [
     "p",
@@ -132,25 +139,27 @@
    ],
    [
     "img",
-    "img/news/449/img001_800px.png"
+    "img/news/449/img001_800px.jpg"
    ],
    [
     "img",
-    "img/news/449/img002_800px.png"
+    "img/news/449/img002_800px.jpg"
    ],
    [
     "p",
     "Text und Bilder: Thomas Mathes, KFV Neustadt/WN"
    ]
-  ],
-  "hero_local": null
+  ]
  },
  {
   "id": "448",
+  "slug": "lehrgang-qualifizierte-erste-hilfe-im-feuerwehrdienst-5",
   "title": "Lehrgang „Qualifizierte Erste Hilfe im Feuerwehrdienst“",
+  "iso": "2026-11-17",
   "date": "17. November 2026",
   "cat": "Lehrgang",
-  "hero": "/images/2026/QEH_Grafenwoehr/img015_800px.png",
+  "grp": "Lehrgang",
+  "hero_local": "img/news/448/img015_800px.jpg",
   "blocks": [
    [
     "p",
@@ -216,15 +225,17 @@
     "p",
     "Text und Bilder: Rüdiger Hettler, Kreisfeuerwehrarzt"
    ]
-  ],
-  "hero_local": "img/news/448/img015_800px.png"
+  ]
  },
  {
   "id": "447",
+  "slug": "erfolgreiche-mta-zwischenpruefung-in-bernstein",
   "title": "Erfolgreiche MTA-Zwischenprüfung in Bernstein",
+  "iso": "2026-11-09",
   "date": "9. November 2026",
   "cat": "MTA",
-  "hero": "/images/2026/MTA_ZP_Bernstein/img004_800px.jpg",
+  "grp": "MTA",
+  "hero_local": "img/news/447/img004_800px.jpg",
   "blocks": [
    [
     "p",
@@ -266,7 +277,966 @@
     "p",
     "Bilder und Text: Michael Roith, KBM Ausbildung"
    ]
-  ],
-  "hero_local": "img/news/447/img004_800px.jpg"
+  ]
+ },
+ {
+  "id": "446",
+  "slug": "erfolgreicher-abschluss-des-ersten-zuendfunke-lehrgangsjahres",
+  "title": "Erfolgreicher Abschluss des ersten Zündfunke-Lehrgangsjahres",
+  "iso": "2026-11-09",
+  "date": "9. November 2026",
+  "cat": "Lehrgang",
+  "grp": "Lehrgang",
+  "hero_local": "img/news/446/img006_800px.jpg",
+  "blocks": [
+   [
+    "p",
+    "Mit dem vierten Lehrgang „Zündfunke Ausbildung – Ausbilderqualifikation Feuerwehr“ wurde die diesjährige Lehrgangsreihe erfolgreich abgeschlossen. Sieben Teilnehmerinnen und Teilnehmer aus dem gesamten Landkreis nahmen an der Veranstaltung teil."
+   ],
+   [
+    "p",
+    "Der Lehrgang behandelte zentrale Themen moderner Ausbildertätigkeit. Auf dem Programm standen unter anderem die Kommunikation als Führungsmittel, didaktische Werkzeuge und Mediennutzung, die Rolle des Ausbilders sowie praktische Lernübungen und Methodentrainings. Ziel war es, die Teilnehmenden für ihre Aufgaben in der Ausbildung noch besser zu qualifizieren und ihnen neue Impulse für ihre tägliche Arbeit zu geben."
+   ],
+   [
+    "p",
+    "Das Feedback der Teilnehmer fiel durchweg positiv aus. Besonders hervorgehoben wurden die kurzweilige Gestaltung des Lehrgangs, die hohe Praxisnähe der Inhalte sowie die gelungene Kombination aus bewährtem und neuem Wissen. Viele Teilnehmer berichteten, dass bestehende Kenntnisse wieder aufgefrischt und gleichzeitig neue Methoden und Ansätze vermittelt wurden. Dabei lag ein besonderer Schwerpunkt darauf, dieses Wissen zielgerichtet und wirkungsvoll in der eigenen Ausbildung einzusetzen."
+   ],
+   [
+    "p",
+    "Einen wichtigen Bestandteil des Lehrgangs bildete zudem der intensive Erfahrungsaustausch unter den Teilnehmerinnen und Teilnehmern. Die Gruppe setzte sich aus Feuerwehrausbildern, Landkreisausbildern und Jugendausbildern zusammen. Durch diese ausgewogene Mischung entstanden zahlreiche fachliche Diskussionen und neue Perspektiven für die Ausbildung auf allen Ebenen."
+   ],
+   [
+    "p",
+    "Besonders erfreulich ist die Entwicklung der Lehrgangsreihe insgesamt: Der Lehrgang in Neuhaus war bereits der vierte und zugleich letzte „Zündfunke“-Lehrgang im Jahr 2026. Gleichzeitig war 2026 das erste Jahr, in dem dieses neue Ausbildungsformat angeboten wurde. Die sehr positive Resonanz der Teilnehmer bestätigt den eingeschlagenen Weg und zeigt den Bedarf an einer solchen Fortbildung für Ausbilderinnen und Ausbilder im Feuerwehrwesen."
+   ],
+   [
+    "p",
+    "Aufgrund der durchweg positiven Rückmeldungen wird die Lehrgangsreihe im kommenden Jahr fortgeführt. Ziel bleibt es, Ausbildern aller Bereiche wertvolle Impulse für ihre Arbeit zu vermitteln und den fachlichen Austausch innerhalb der Feuerwehren des Landkreises weiter zu stärken."
+   ],
+   [
+    "img",
+    "img/news/446/img001_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/446/img002_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/446/img003_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/446/img004_800px.jpg"
+   ],
+   [
+    "p",
+    "Bild und Text: Michael Roith, KBM Ausbildung"
+   ]
+  ]
+ },
+ {
+  "id": "445",
+  "slug": "lehrgangskatalog-2027-veroeffentlicht",
+  "title": "Lehrgangskatalog 2027 veröffentlicht",
+  "iso": "2026-11-04",
+  "date": "4. November 2026",
+  "cat": "Lehrgang",
+  "grp": "Lehrgang",
+  "hero_local": null,
+  "blocks": [
+   [
+    "p",
+    "Der Lehrgangskatalog für das Ausbildungsjahr 2027 wurde veröffentlicht, die zugehörige PDF-Datei kann aus dem Downloadbereich heruntergeladen werden."
+   ],
+   [
+    "p",
+    "Bitte das Anschreiben zum Lehrgangskatalog, das auch über den Dienstweg an die Kommandanten verteilt wurde, beachten."
+   ],
+   [
+    "p",
+    "Die Lehrgänge können ab sofort auf der Homepage in der Lehrgangsübersicht eingesehen und über die im Lehrgangskatalog erwähnte Vorgehensweise (siehe Punkt 2. Anmeldeverfahren / Hinweise zum Lehrgang) gebucht werden."
+   ],
+   [
+    "p",
+    "Anschreiben zum Download:"
+   ],
+   [
+    "p",
+    "Anschreiben zum Lehrgangskatalog der Kreisausbildungsstellen Neustadt a.d.Waldnaab"
+   ],
+   [
+    "p",
+    "Der benötigte Adobe Acrobat Reader kann ... Weiterlesen..."
+   ],
+   [
+    "p",
+    "Lehrgangskatalog 2027 zum Download:"
+   ],
+   [
+    "p",
+    "Lehrgangskatalog der Kreisausbildungsstellen Neustadt a.d.Waldnaab"
+   ],
+   [
+    "p",
+    "Der benötigte Adobe Acrobat Reader kann ... Weiterlesen..."
+   ]
+  ]
+ },
+ {
+  "id": "444",
+  "slug": "staerkemeldung-2026-anschreiben-formular-hinweisblatt",
+  "title": "Stärkemeldung 2026 | Anschreiben, Formular, Hinweisblatt",
+  "iso": "2026-10-27",
+  "date": "27. Oktober 2026",
+  "cat": "Verband",
+  "grp": "Verband",
+  "hero_local": null,
+  "blocks": [
+   [
+    "p",
+    "Das Jahr neigt sich dem Ende zu und die Abgabe der Stärkemeldung 2026 steht an."
+   ],
+   [
+    "p",
+    "Werte Kommandanten, werte Führungsdienstgrade,"
+   ],
+   [
+    "p",
+    "das Formular zur Stärkemeldung 2026 wird aktuell per E-Mail über die Führungsdienstgrade der Kreisbrandinspektion an die Kommandanten verteilt. Der Vollständigkeit halber gibt es die Schriftstücke auch hier zum Download."
+   ],
+   [
+    "p",
+    "Das Anschreiben an die Kommandanten sowie das Formular zur Stärkemeldung 2026 mit Hinweisblatt als Ausfüllhilfe sind im Downloadbereich verfügbar:"
+   ],
+   [
+    "p",
+    "Anschreiben zur Stärkemeldung 2026"
+   ],
+   [
+    "p",
+    "Formular F.004-04 Stärkemeldung 2026"
+   ],
+   [
+    "p",
+    "Der benötigte Adobe Acrobat Reader kann Weiterlesen..."
+   ]
+  ]
+ },
+ {
+  "id": "443",
+  "slug": "verstaerkung-fuer-die-brandbekaempfung",
+  "title": "Verstärkung für die Brandbekämpfung",
+  "iso": "2026-10-06",
+  "date": "6. Oktober 2026",
+  "cat": "Lehrgang",
+  "grp": "Lehrgang",
+  "hero_local": "img/news/443/img001_800px.jpg",
+  "blocks": [
+   [
+    "p",
+    "Erneut haben sich 18 engagierte Feuerwehrfrauen und -männer der schweißtreibenden Ausbildung zum Atemschutzgeräteträger des Kreisfeuerwehrverbandes Neustadt a.d.Waldnaab gestellt."
+   ],
+   [
+    "p",
+    "Eine Woche stellten sich 18 Feuerwehrdienstleistende der umfangreichen Ausbildung, damit sie im Ernstfall beispielsweise in verqualmte Häuser rennen oder brennende PKW löschen können. An fünf Tagen fanden sich dazu die Teilnehmer am Ausbildungsstandort des Landkreises im Feuerwehrgerätehaus Neustadt/Waldnaab, sowie der Atemschutzübungsanlage in Neuhaus ein. Dabei waren Themen wie der Umgang mit einem Strahlrohr und der Schlauchführung, bis hin zur Orientierung in verrauchten Räumen, sowie die Personenrettung enthalten. Da jeder Handgriff beim Anlegen der schweren Atemschutzgeräte richtig sitzen muss, wurde auch hierauf ein großes Augenmerk gelegt und sogar das Anlegen in einem fahrenden Löschfahrzeug beübt. Die aufeinander aufbauenden Themenfelder wurden durch fünf Atemschutzausbilder des Landkreises vermittelt. Nachdem die schriftliche Prüfung bestanden war, mussten sich die Frauen und Männer noch einer kleinen Einsatzübung als praktische Prüfung stellen. „Die Arbeiten als Atemschutzgeräteträger sind sehr umfangreich, wir haben euch die Basics beigebracht. Nun liegt es an euch, das erlernte weiterzubilden und im Ernstfall in die Tat umzusetzen.“ appellierte Lehrgangsleiter Marco Spranger (FF Neustadt/WN) zum Abschluss an die Teilnehmer. Die Zeugnisse überreichte Kreisbrandrat Marco Saller an die erleichterten und frischgebackenen Atemschutzgeräteträger. Dabei dankte er auch allen für die Übernahme dieser verantwortungsvollen Aufgabe."
+   ],
+   [
+    "img",
+    "img/news/443/img003_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/443/img004_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/443/img008_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/443/img009_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/443/img010_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/443/img011_800px.jpg"
+   ],
+   [
+    "p",
+    "Text und Bilder: Marco Spranger, Lehrgangsleiter (FF Neustadt/WN.)"
+   ]
+  ]
+ },
+ {
+  "id": "442",
+  "slug": "zwei-neue-koffer-vervollstaendigen-fachbereichsarbeit-inhalt-aufgefrischt-und-aktuell",
+  "title": "Zwei neue Koffer vervollständigen Fachbereichsarbeit – Inhalt aufgefrischt und aktuell",
+  "iso": "2026-10-05",
+  "date": "5. Oktober 2026",
+  "cat": "Fachbereiche",
+  "grp": "Fachbereiche",
+  "hero_local": "img/news/442/img001_800px.jpg",
+  "blocks": [
+   [
+    "p",
+    "Zwei Neue Koffer vervollständigen Fachbereichsarbeit – Inhalt aufgefrischt und aktuell"
+   ],
+   [
+    "p",
+    "In 25 Jahren Brandschutzerziehung konnte die Zahl der insbesondere durch Kinder verursachten Brände – und damit von Todesfällen und Verletzungen - deutlich reduziert worden. Dieser großen Bedeutung der Brandschutzerziehung wird nun auch das 2025 novellierte Bayerische Feuerwehrgesetz gerecht, indem es erstmals die Brandschutzerziehung als Aufgabe der Gemeinde aufnimmt. Die offizielle Übergabe der Koffer erfolgte durch Kreisbrandrat Marco Saller an den Fachbereichsleiter Thomas Mathes. Die beiden „Neuen“ Koffer sind für die Inspektionsbereiche Neustadt Ost und West gedacht. Dort können diese bei den bekannten Ansprechpartnern von Brandschutzerzieher/innen ausgeliehen werden. Einsatzgebiet vom Kindergarten bis zur Seniorenarbeit sind verschiedene Möglichkeiten auf zu zeigen. Mit der Neugestaltung der Brandschutzerziehung für den Einsatz in der Grundschule enthält der Koffer nun deutlich mehr Hardware. Diese ist speziell auf die Versuche im BE-Ordner „Alles über Feuer und Rauch“ abgestimmt. „Zusätzlich sind neue Themenbereiche wie etwa Brandgefahren durch Elektrizität mit aufgenommen worden“, berichtete Mathes bei der Übernahme. Die Kosten der vom Fachbereich 9 neu konzipierten Koffer werden vollständig vom Kreisfeuerwehrverband Neustadt übernommen. Die auch neu angeschafften Verbrennungsdreiecke sponsert die Versicherungskammer Bayern."
+   ],
+   [
+    "img",
+    "img/news/442/img002_800px.jpg"
+   ],
+   [
+    "p",
+    "Text: Thomas Mathes, Leiter Fachbereich 9, KFV Neustadt/WN. Bilder: Alexander Kleber, KBM Gefahrgut und Öffentlichkeitsarbeit"
+   ]
+  ]
+ },
+ {
+  "id": "441",
+  "slug": "erfolgreiche-mta-abschlusspruefung-im-feuerwehrhaus-mantel",
+  "title": "Erfolgreiche MTA-Abschlussprüfung im Feuerwehrhaus Mantel",
+  "iso": "2026-10-04",
+  "date": "4. Oktober 2026",
+  "cat": "MTA",
+  "grp": "MTA",
+  "hero_local": "img/news/441/IMG_4900.jpg",
+  "blocks": [
+   [
+    "p",
+    "Neun Feuerwehrdienstleistende aus den Feuerwehren Hannersgrün und Grafenwöhr haben erfolgreich ihre Abschlussprüfung der Modularen Truppausbildung (MTA) abgelegt. Die Prüfung fand im Feuerwehrhaus Mantel statt und bildete einen wichtigen Meilenstein in der feuerwehrtechnischen Ausbildung der Teilnehmerinnen und Teilnehmer."
+   ],
+   [
+    "p",
+    "Mit der bestandenen Prüfung haben die Feuerwehrkameradinnen und Feuerwehrkameraden ihr erlerntes Wissen und ihre praktischen Fähigkeiten unter Beweis gestellt und damit einen weiteren wichtigen Schritt in ihrer Feuerwehrlaufbahn gemeistert."
+   ],
+   [
+    "p",
+    "Folgende Teilnehmer haben die MTA-Abschlussprüfung erfolgreich bestanden:"
+   ],
+   [
+    "p",
+    "Freiwillige Feuerwehr Hannersgrün:"
+   ],
+   [
+    "p",
+    "Louis Kick"
+   ],
+   [
+    "p",
+    "Laura Hiltl"
+   ],
+   [
+    "p",
+    "Annalena Krauß"
+   ],
+   [
+    "p",
+    "Lorenz Häring"
+   ],
+   [
+    "p",
+    "Freiwillige Feuerwehr Grafenwöhr:"
+   ],
+   [
+    "p",
+    "David Daubenmerkl"
+   ],
+   [
+    "p",
+    "Celina Daubenmerkl"
+   ],
+   [
+    "p",
+    "Johannes Pappenberger"
+   ],
+   [
+    "p",
+    "Felix Walberer"
+   ],
+   [
+    "p",
+    "Samuel Englhardt"
+   ],
+   [
+    "h3",
+    "Dank an alle Beteiligten"
+   ],
+   [
+    "p",
+    "Ein herzliches Dankeschön gilt der Freiwilligen Feuerwehr Mantel für die Gastfreundschaft, die Bereitstellung der Räumlichkeiten sowie die Verpflegung mit einer gemeinsamen Brotzeit im Anschluss an die Prüfung."
+   ],
+   [
+    "p",
+    "Ein besonderer Dank geht an Wolfgang Janner, stellvertretender Kommandant der Feuerwehr Mantel, der sich um die Organisation und den reibungslosen Ablauf der Modularen Truppausbildung gekümmert hat. Sein Engagement und die geleistete Organisationsarbeit trugen wesentlich zur erfolgreichen Durchführung der Ausbildung bei."
+   ],
+   [
+    "p",
+    "Ebenso bedanken wir uns bei den Schiedsrichtern KBM Michael Roith, KBM Timo Krauß, Martin Göppel und Alexander Krauß, die sich die Zeit genommen haben, die Abschlussprüfung abzunehmen und die Leistungen der Teilnehmer zu bewerten."
+   ],
+   [
+    "h3",
+    "Herzlichen Glückwunsch zur bestandenen Prüfung!"
+   ],
+   [
+    "p",
+    "Wir gratulieren allen Absolventinnen und Absolventen herzlich zur erfolgreich bestandenen MTA-Abschlussprüfung. Mit ihrem Engagement und ihrer Bereitschaft, Zeit in die Ausbildung zu investieren, leisten sie einen wichtigen Beitrag zur Einsatzbereitschaft unserer Feuerwehren."
+   ],
+   [
+    "p",
+    "Für ihren weiteren Feuerwehrdienst wünschen wir ihnen viel Erfolg, Freude an der ehrenamtlichen Tätigkeit und vor allem, dass sie stets gesund von ihren Einsätzen zurückkehren."
+   ],
+   [
+    "img",
+    "img/news/441/IMG_4920.jpg"
+   ],
+   [
+    "img",
+    "img/news/441/IMG_4915.jpg"
+   ],
+   [
+    "img",
+    "img/news/441/IMG_4914.jpg"
+   ],
+   [
+    "p",
+    "Bilder und Text: Alexander Krauß (FB 6 Öffentlichkeitsarbeit)"
+   ]
+  ]
+ },
+ {
+  "id": "440",
+  "slug": "langjaehriger-feuerwehrdienst-gewuerdigt-ehrenzeichenverleihung-in-der-gemeinde-georgenberg",
+  "title": "Langjähriger Feuerwehrdienst gewürdigt – Ehrenzeichenverleihung in der Gemeinde Georgenberg",
+  "iso": "2026-10-04",
+  "date": "4. Oktober 2026",
+  "cat": "Ehrung",
+  "grp": "Ehrung",
+  "hero_local": "img/news/440/4784e43e-885d-4b14-8c56-d295674674c6_800_px.jpg",
+  "blocks": [
+   [
+    "p",
+    "Auszeichnung für 25 und 40 Jahre aktiven Feuerwehrdienst"
+   ],
+   [
+    "p",
+    "Im Rahmen einer feierlichen Ehrenzeichenverleihung wurden verdiente Feuerwehrkameraden der Freiwilligen Feuerwehren Georgenberg und Waldkirch für ihre langjährige aktive Dienstzeit ausgezeichnet. Sie erhielten die Staatlichen Ehrenzeichen für 25 beziehungsweise 40 Jahre treuen Dienst bei der Feuerwehr."
+   ],
+   [
+    "p",
+    "Die Verleihung der Ehrenzeichen nahmen Landrat Andreas Meier und Kreisbrandrat Marco Saller vor. Beide würdigten damit das jahrzehntelange ehrenamtliche Engagement der Feuerwehrkameraden. Kreisbrandmeister Alexander Klettner schloss sich den Glückwünschen an und überreichte den Geehrten als Zeichen der Anerkennung Geschenke des Landkreises."
+   ],
+   [
+    "p",
+    "Auch Erster Bürgermeister Wolfgang Bock gratulierte den ausgezeichneten Feuerwehrmännern im Namen der Gemeinde Georgenberg und sprach ihnen seinen herzlichen Dank aus. In seinen Worten unterstrich er den hohen Stellenwert des Feuerwehrdienstes und betonte, wie unverzichtbar die ehrenamtliche Arbeit der Feuerwehren für die Sicherheit und das Wohl der Bevölkerung ist."
+   ],
+   [
+    "p",
+    "25 beziehungsweise 40 Jahre aktiver Feuerwehrdienst stehen für Verlässlichkeit, Kameradschaft und die Bereitschaft, Verantwortung für andere zu übernehmen."
+   ],
+   [
+    "p",
+    "Die Gemeinde Georgenberg gratuliert allen Geehrten herzlich zu ihren Auszeichnungen und bedankt sich für ihren jahrzehntelangen, unermüdlichen Einsatz zum Wohle der Allgemeinheit."
+   ],
+   [
+    "p",
+    "Text: Alexander Krauß (FB 6 Öffentlichkeitsarbeit)"
+   ]
+  ]
+ },
+ {
+  "id": "439",
+  "slug": "ehrenzeichenverleihung-fuer-langjaehrigen-aktiven-feuerwehrdienst-bei-der-ff-hammerles",
+  "title": "Ehrenzeichenverleihung für langjährigen aktiven Feuerwehrdienst bei der FF Hammerles",
+  "iso": "2026-10-04",
+  "date": "4. Oktober 2026",
+  "cat": "Ehrung",
+  "grp": "Ehrung",
+  "hero_local": "img/news/439/IMG_2417_800px.jpg",
+  "blocks": [
+   [
+    "p",
+    "Würdigung für 25, 40 und 50 Jahre aktiven Feuerwehrdienst"
+   ],
+   [
+    "p",
+    "Am 19. September 2026 fand bei der Freiwilligen Feuerwehr Hammerles die feierliche Ehrenzeichenverleihung für 25, 40 und 50 Jahre aktiven Feuerwehrdienst statt. Im Mittelpunkt der Veranstaltung standen die Feuerwehrdienstleistenden, die sich über Jahrzehnte hinweg ehrenamtlich für die Sicherheit ihrer Mitmenschen eingesetzt haben."
+   ],
+   [
+    "p",
+    "Die Verleihung der staatlichen Ehrenzeichen wurde durch Landrat Andreas Meier und Kreisbrandrat Marco Saller vorgenommen. Kreisbrandinspektor Martin List und Kreisbrandmeisterin Carola Adam überreichten den Geehrten die Ehrungsgeschenke des Landkreises Neustadt an der Waldnaab."
+   ],
+   [
+    "p",
+    "In ihren Gruß- und Dankesworten hoben Landrat Andreas Meier und Kreisbrandrat Marco Saller die große Bedeutung des Ehrenamts für die Gesellschaft hervor. Sie würdigten das langjährige Engagement der Feuerwehrdienstleistenden, die über viele Jahre hinweg ihre Freizeit in den Dienst der Allgemeinheit gestellt haben."
+   ],
+   [
+    "p",
+    "Ein besonderer Dank galt dabei auch den Familien, Partnern und weiteren Unterstützern im persönlichen Umfeld der Geehrten. Ohne deren Verständnis und Rückhalt wäre ein derart zeitintensives und verantwortungsvolles Ehrenamt oftmals nicht möglich."
+   ],
+   [
+    "p",
+    "Für den Markt Parkstein überbrachte Erster Bürgermeister Reinhard Sollfrank die Glückwünsche und sprach den Geehrten seinen Dank für ihren langjährigen und wertvollen Einsatz aus."
+   ],
+   [
+    "p",
+    "Die Ehrenzeichenverleihung machte einmal mehr deutlich, wie wichtig ehrenamtliches Engagement für das Feuerwehrwesen und die Sicherheit der Bevölkerung ist. Die Auszeichnungen für 25, 40 und 50 Jahre aktiven Feuerwehrdienst stehen dabei nicht nur für jahrzehntelange Treue zur Feuerwehr, sondern auch für Einsatzbereitschaft, Kameradschaft und gelebte Verantwortung gegenüber der Gemeinschaft."
+   ],
+   [
+    "p",
+    "Herzlichen Glückwunsch an alle Geehrten und vielen Dank für ihren jahrzehntelangen Dienst zum Wohle der Allgemeinheit!"
+   ],
+   [
+    "p",
+    "Text: Alexander Krauß (FB 6 Öffentlichkeitsarbeit)"
+   ]
+  ]
+ },
+ {
+  "id": "438",
+  "slug": "grosse-schauuebung-im-jubilaeumsjahr-der-ff-altenhammer",
+  "title": "Große Schauübung im Jubiläumsjahr der FF Altenhammer",
+  "iso": "2026-10-02",
+  "date": "2. Oktober 2026",
+  "cat": "Aus den Wehren",
+  "grp": "Aus den Wehren",
+  "hero_local": "img/news/438/img001_800px.jpg",
+  "blocks": [
+   [
+    "p",
+    "Erst wurde es spannend, dann gemütlich: Die Feuerwehr Altenhammer hatte am Samstag, 26. September, zu einer Schauübung und anschließendem Weinabend ins Feuerwehrhaus eingeladen. Die Veranstaltung war ein weiterer Höhepunkt im Jubiläumsjahr zum 100-jährigen Bestehen der Feuerwehr, das mit mehreren besonderen Veranstaltungen über das gesamte Jahr hinweg gefeiert wird. Bei der Schauübung bekamen die zahlreichen Zuschauer einen realitätsnahen Verkehrsunfall zu sehen. Zwei Personen waren betroffen: Während eine Person leicht verletzt war, wurde eine weitere Person im Unfallfahrzeug eingeklemmt und bewusstlos vorgefunden. Für die eingesetzten Kräfte begann damit ein anspruchsvoller Einsatz, bei dem jeder Handgriff sitzen musste. Beteiligt waren der Helfer vor Ort (HVO) Flossenbürg, der Rettungsdienst aus Neustadt, Notarzt Dr. Thomas Fütterer sowie die Feuerwehren aus Floß und Flossenbürg. Kommandant Rüdiger Hettler von der Feuerwehr Altenhammer übernahm die Rolle des Kommentators. Schritt für Schritt erklärte er den Zuschauern das Vorgehen der Einsatzkräfte und gab verständliche Einblicke in die verschiedenen Maßnahmen bei einem Verkehrsunfall. Dadurch konnten die Besucher hautnah mitverfolgen, wie die einzelnen Einsatzorganisationen zusammenarbeiteten und welche Gerätschaften bei der Rettung zum Einsatz kamen. Nach der Übung gab es für die Besucher noch einiges zu entdecken. Die eingesetzten Fahrzeuge und Gerätschaften konnten aus nächster Nähe besichtigt werden. Dabei nutzten viele die Gelegenheit, sich über die Ausrüstung zu informieren und mit den Einsatzkräften ins Gespräch zu kommen. Anschließend wechselte die Atmosphäre vom Einsatzgeschehen in den gemütlichen Teil des Tages. Im Feuerwehrhaus warteten zunächst Kaffee und Kuchen auf die Besucher, bevor nahtlos der Weinabend begann. Bei fränkischen Weinen, leckerem Essen und guter Unterhaltung ließen es sich die Gäste gut gehen. Für die musikalische Begleitung sorgten die Mittelberg Musikanten. Schnell entwickelte sich eine ausgelassene Stimmung, die die Gäste bis spät in die Nacht zusammenhielt. Damit verband die Feuerwehr Altenhammer bei ihrer Jubiläumsveranstaltung Information und Unterhaltung auf besondere Weise: Die Schauübung zeigte eindrucksvoll die wichtige Zusammenarbeit der verschiedenen Einsatzorganisationen, während der anschließende Weinabend Gelegenheit zum gemütlichen Beisammensein bot. Ein rundum gelungener weiterer Baustein im Jubiläumsjahr der Feuerwehr Altenhammer."
+   ],
+   [
+    "p",
+    "Text und Bild: Silke Schulte-Bahrenberg, FF Altenhammer"
+   ]
+  ]
+ },
+ {
+  "id": "437",
+  "slug": "dienstversammlung-mit-wahl-der-kommandanten-der-ff-letzau",
+  "title": "Dienstversammlung mit Wahl der Kommandanten der FF Letzau",
+  "iso": "2026-09-29",
+  "date": "29. September 2026",
+  "cat": "Aus den Wehren",
+  "grp": "Aus den Wehren",
+  "hero_local": "img/news/437/img001_800px.jpg",
+  "blocks": [
+   [
+    "p",
+    "Am 26.09.2026 fand in Letzau eine Dienstversammlung der FF Letzau statt. Grund für die Dienstversammlung war die Neuwahl der Kommandanten, nachdem der bisherige Kommandant Jürgen Götz sein Amt zum 01. August aus persönlichen Gründen niederlegte. Markus Gallitzendörfer eröffnete in seiner Funktion als oberster Dienstherr der Feuerwehr Letzau und 1. Bürgermeister der Gemeinde Theisseil die Versammlung und leitete die Wahl. Als Wahlhelfer standen ihm Kreisbrandrat (KBR) Marco Saller und Kreisbrandmeister (KBM) Dominik Lang zur Seite."
+   ],
+   [
+    "p",
+    "Zum Kommandanten wurde von den anwesenden einstimmig Daniel Fenzl gewählt. Zum stellv. Kommandanten wurde von den anwesenden einstimmig Michael Schwägerl gewählt."
+   ],
+   [
+    "p",
+    "Daniel Fenzl dankte in seiner Antrittsrede den Anwesenden für das Vertrauen sowie Jürgen Götz und Michael Schwägerl für ihr bisheriges Engagement für die Feuerwehr Letzau. KBR Marco Saller betonte in seinem Grußwort die stets gute und harmonische Zusammenarbeit mit Jürgen Götz und sicherte den neu gewählten Kommandanten seine volle Unterstützung zu."
+   ],
+   [
+    "p",
+    "Bild: Stefan Kett Text: Daniel Fenzl"
+   ]
+  ]
+ },
+ {
+  "id": "436",
+  "slug": "erfolgreicher-maschinistenlehrgang-im-inspektionsbereich-ost",
+  "title": "Erfolgreicher Maschinistenlehrgang im Inspektionsbereich Ost",
+  "iso": "2026-09-27",
+  "date": "27. September 2026",
+  "cat": "Lehrgang",
+  "grp": "Lehrgang",
+  "hero_local": "img/news/436/img004_800px.jpg",
+  "blocks": [
+   [
+    "p",
+    "23 Feuerwehrdienstleistende aus dem Landkreis Neustadt an der Waldnaab erfolgreich ausgebildet"
+   ],
+   [
+    "p",
+    "Vom 5. bis 12. September 2026 fand am Feuerwehrgerätehaus in Vohenstrauß ein Maschinistenlehrgang für die Feuerwehren des Landkreises Neustadt an der Waldnaab statt. Insgesamt 23 Feuerwehrdienstleistende stellten sich der anspruchsvollen Ausbildung und konnten den Lehrgang erfolgreich abschließen."
+   ],
+   [
+    "p",
+    "Eröffnet wurde der Lehrgang durch Kreisbrandinspektor Martin List. Unter der Leitung von Lehrgangsleiter Christian Schön wurden die Teilnehmer in einer intensiven Ausbildungswoche auf ihre zukünftigen Aufgaben als Maschinisten vorbereitet."
+   ],
+   [
+    "p",
+    "Der Maschinist übernimmt im Feuerwehreinsatz eine wichtige Aufgabe. Er ist für die Bedienung und Überwachung des Feuerwehrfahrzeuges, der Feuerlöschkreiselpumpen sowie verschiedener kraftbetriebener Geräte verantwortlich. Entsprechend umfangreich war das Ausbildungsprogramm."
+   ],
+   [
+    "p",
+    "Zu Beginn standen die Aufgaben des Maschinisten, das Kennenlernen verschiedener Löschfahrzeuge, sowie die Bedienung und Funktionsweise von Feuerlöschkreiselpumpen auf dem Programm. Weitere Schwerpunkte waren die Motorenkunde, die verschiedenen Arten von Entlüftungseinrichtungen, Arten und Besonderheiten bei der Wasserförderung und der Wasserentnahme, Tragkraftspritzen und Heckpumpen. Auch der richtige Umgang mit Stromerzeugern, Überdrucklüfter und weiteren kraftbetriebenen Geräten wurde vermittelt."
+   ],
+   [
+    "p",
+    "Neben der praktischen Ausbildung wurden auch wichtige rechtliche und theoretische Grundlagen behandelt. Dazu gehörten unter anderem die Dienst- und Unfallverhütungsvorschriften, das Straßenverkehrsrecht sowie die rechtlichen Besonderheiten bei Einsatzfahrten mit Feuerwehrfahrzeugen."
+   ],
+   [
+    "p",
+    "Ein wesentlicher Bestandteil des Lehrgangs war die praktische Ausbildung. Die Teilnehmer übten unter anderem den Hydranten-, Tank- und Saugbetrieb mit ihren Feuerlöschkreiselpumpen. Bei einer umfangreichen Ausbildung im Gelände mussten die angehenden Maschinisten außerdem die Wasserförderung über längere Wegstrecken und einem 5.000l Faltbehälter in der Schlauchstrecke beherrschen, sowie Störungen an Feuerlöschkreiselpumpen erkennen und beheben. Auch das anschließende Wiederherstellen der Einsatzbereitschaft gehörten zum Ausbildungsumfang."
+   ],
+   [
+    "p",
+    "Zum erfolgreichen Abschluss mussten die Teilnehmer eine schriftliche Prüfung ablegen. Nach einer intensiven Ausbildungswoche konnten schließlich alle Teilnehmer ihre Zeugnisse entgegennehmen."
+   ],
+   [
+    "p",
+    "Bei der Abschlussveranstaltung gratulierte Lehrgangsleiter Christian Schön allen Teilnehmern zur bestandenen Maschinistenausbildung. Gleichzeitig bedankte er sich für das große Interesse und die sehr gute Disziplin während des gesamten Lehrgangs. Sein Dank galt ebenso seinen Ausbilderkollegen Johannes Sommer, Reinhard Lehner, Reinhard Eckert und Dominik Muhr, die mit ihrer hohen Ausbildungsbereitschaft und tatkräftigen Unterstützung zum Gelingen des Lehrgangs beigetragen haben."
+   ],
+   [
+    "p",
+    "Ein besonderer Dank ging auch an Kathrin Süß, die während der Pausen für die Verpflegung der Lehrgangsteilnehmer und Ausbilder sorgte."
+   ],
+   [
+    "p",
+    "Für die hervorragenden Rahmenbedingungen bedankte sich Schön zudem bei der Stadt Vohenstrauß sowie bei der Freiwilligen Feuerwehr Vohenstrauß unter der Führung von Anton Schwägerl. Durch die Überlassung des Feuerwehrgerätehauses, des Unterrichtsraumes und der benötigten Gerätschaften konnte der Lehrgang praxisnah und unter optimalen Bedingungen durchgeführt werden."
+   ],
+   [
+    "p",
+    "Auch Kreisbrandrat Marco Saller gratulierte den frisch ausgebildeten Maschinisten zu ihrem erfolgreichen Abschluss. Er legte den Teilnehmern nahe, sich auch nach dem Lehrgang intensiv mit den Löschfahrzeugen, Pumpen und Geräten ihrer jeweiligen Feuerwehr am Standort auseinanderzusetzen. „Im Lehrgang wurde der Grundstein für einen erfolgreichen Maschinisten gelegt“, gab Saller den Teilnehmern mit auf den Weg."
+   ],
+   [
+    "p",
+    "Saller bedankte sich ebenfalls bei der Stadt Vohenstrauß und bei Anton Schwägerl für die Unterstützung und die Bereitstellung der örtlichen Möglichkeiten. Ebenso galt sein Dank den Landkreisausbildern für Maschinisten für die geleistete Ausbildungsarbeit."
+   ],
+   [
+    "p",
+    "Im Anschluss übernahm Kreisbrandrat Marco Saller die Zeugnisübergabe und überreichte den Teilnehmern ihre Urkunden zum erfolgreichen Abschluss der Ausbildung. Abschließend wünschte Saller allen frisch ausgebildeten Maschinisten allzeit erfolgreiche und vor allem unfallfreie Einsätze."
+   ],
+   [
+    "p",
+    "Damit stehen den Feuerwehren im Landkreis Neustadt a.d.Waldnaab künftig weitere qualifizierte Maschinisten zur Verfügung, die bei Einsätzen für die sichere und fachgerechte Bedienung der Feuerwehrfahrzeuge, Pumpen und technischen Gerätschaften sorgen."
+   ],
+   [
+    "img",
+    "img/news/436/img004_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/436/img012_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/436/img023_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/436/img026_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/436/img035_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/436/img045_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/436/img066_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/436/img071_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/436/img078_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/436/img092_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/436/img094_800px.jpg"
+   ],
+   [
+    "p",
+    "Text: Christian Schön, Lehrgangsleiter, FF Waldthurn"
+   ],
+   [
+    "p",
+    "Bilder:"
+   ],
+   [
+    "li",
+    "Gruppenfoto und Foto aus dem Lehrsaal: Christian Schön, Lehrgangsleiter, FF Waldthurn"
+   ],
+   [
+    "li",
+    "Alle anderen: Alexander Kleber, KBM GG & ÖA"
+   ]
+  ]
+ },
+ {
+  "id": "435",
+  "slug": "schaumtrainer-macht-halt-in-waldthurn",
+  "title": "Schaumtrainer macht Halt in Waldthurn",
+  "iso": "2026-08-05",
+  "date": "5. August 2026",
+  "cat": "Lehrgang",
+  "grp": "Lehrgang",
+  "hero_local": "img/news/435/img009_800px.jpg",
+  "blocks": [
+   [
+    "p",
+    "Feuerwehrübung mit Schaumtrainer"
+   ],
+   [
+    "p",
+    "Am 16.07.2026 fand eine praxisorientierte und lehrreiche Übung der Freiwilligen Feuerwehr mit Schwerpunkt „Löschschaum“ statt. Unter Leitung der erfahrenen Landkreisausbilder Hubert Witzl von der FF Floß und Andreas Holfelner von der FF Waldthurn wurde den Teilnehmerinnen und Teilnehmern das Thema vermittelt."
+   ],
+   [
+    "p",
+    "Zusammensetzung und Besonderheiten von Löschschaum"
+   ],
+   [
+    "p",
+    "Inhaltlich drehte sich die Ausbildung zunächst um die Grundlagen des Löschschaums. Dieser besteht aus Wasser, einem Schaummittel und Luft, wobei die Mischung dieser Komponenten entscheidend für die Qualität und Einsatzfähigkeit des Schaums ist. Besonders hervorgehoben wurden die thermische Isolation, die Haftfähigkeit und die Sauerstoffabschirmung des Schaums, die ihn zu einem effektiven Löschmittel machen."
+   ],
+   [
+    "p",
+    "Einsatzgebiete und Techniken"
+   ],
+   [
+    "p",
+    "Löschschaum findet seine Anwendung vor allem bei Bränden von flüssigen Stoffen (z. B. Kraftstoffen), Kunststoffbränden und in industriellen Szenarien. Die Ausbilder erläuterten verschiedene Einsatztechniken, darunter die Flutung großer Flächen, das punktgenaue Aufbringen und die Deckung von Brandherden."
+   ],
+   [
+    "p",
+    "Schaumarten und Schaummittel"
+   ],
+   [
+    "p",
+    "In einer weiteren theoretischen Einheit wurden die Unterschiede zwischen Schwer-, Mittel- und Leichtschaum beleuchtet. Schwer- und Mittelschaum eignen sich für großflächige Anwendungen, während Leichtschaum aufgrund seiner geringen Dichte zur Füllung von Räumen geeignet ist. Die Wahl des Schaummittels hängt von der Art des Brandes und den Umweltbedingungen ab, wobei synthetische und proteinbasierte Schaummittel vorgestellt wurden."
+   ],
+   [
+    "p",
+    "Geräte und Grundlagen des Schaumeinsatzes"
+   ],
+   [
+    "p",
+    "Ein weiterer Schwerpunkt lag auf der Verwendung unterschiedlicher Schaumrohre, wie dem Mittelschaumrohr und dem Kombinationsrohr. Ebenso wurden die Prinzipien eines Löschschaumaufbaus besprochen, wobei die Teilnehmer die Begriffe „Verschäumungszahl“ und „Zumischrate“ praktisch kennenlernen konnten. Der korrekte Aufbau einer Löschanlage und die richtige Dosierung standen hierbei besonders im Fokus."
+   ],
+   [
+    "p",
+    "Praktische Übungen und Experimente"
+   ],
+   [
+    "p",
+    "Ein Highlight der Veranstaltung waren die praktischen Übungen an einer Miniaturschaumanlage. Die Teilnehmer konnten verschiedene Schaumarten erzeugen und deren Eigenschaften bei der Brandbekämpfung testen. Zudem führten die Ausbilder Modellexperimente durch, um den Zusammenhang zwischen Schaummenge, Zumischung und Effektivität zu verdeutlichen. Diese anschaulichen Versuche erleichterten das Verständnis komplexer Zusammenhänge und sensibilisierten für die Bedeutung präziser Einstellungen."
+   ],
+   [
+    "p",
+    "Abschluss der Übung"
+   ],
+   [
+    "p",
+    "Nach einem intensiven und lehrreichen Tag gab es zum Abschluss ein gemütliches Beisammensein mit Grillspezialitäten, bei dem die Kameradschaft weiter gestärkt wurde. Zum Dank für ihren engagierten Einsatz erhielt jeder der beiden Ausbilder vom 1. Kommandanten Michael Bäumler eine Feuerwehrtasse als kleine Anerkennung."
+   ],
+   [
+    "p",
+    "Die Übung war ein voller Erfolg und hat nicht nur zur fachlichen Weiterbildung beigetragen, sondern auch die Zusammenarbeit innerhalb der Feuerwehr nachhaltig gefördert."
+   ],
+   [
+    "img",
+    "img/news/435/img001_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/435/img003_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/435/img006_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/435/img007_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/435/img008_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/435/img010_800px.jpg"
+   ],
+   [
+    "p",
+    "Text: Josef Pflaum sen., FF Waldthurn"
+   ],
+   [
+    "p",
+    "Bilder: Christian Schön und Andreas Holfelner, FF Waldthurn"
+   ]
+  ]
+ },
+ {
+  "id": "434",
+  "slug": "erfolgreiche-mta-abschlusspruefung-in-friedersreuth",
+  "title": "Erfolgreiche MTA-Abschlussprüfung in Friedersreuth",
+  "iso": "2026-08-04",
+  "date": "4. August 2026",
+  "cat": "MTA",
+  "grp": "MTA",
+  "hero_local": "img/news/434/img005_800px.jpg",
+  "blocks": [
+   [
+    "p",
+    "In Friedersreuth stellten sich kürzlich Feuerwehrdienstleistende der Feuerwehren Burkhardsreuth, Filchendorf und Riggau der Abschlussprüfung der Modularen Truppausbildung (MTA). Die Prüfung bildet den Abschluss der Feuerwehrgrundausbildung und ist ein wichtiger Meilenstein auf dem Weg zu weiterer Verantwortung im Einsatzdienst."
+   ],
+   [
+    "p",
+    "Die MTA-Abschlussprüfung gliederte sich in drei Bereiche: Truppaufgaben, Gruppenaufgabe sowie einen theoretischen Prüfungsteil."
+   ],
+   [
+    "p",
+    "Anspruchsvolle Truppaufgaben"
+   ],
+   [
+    "p",
+    "Im Bereich der Truppaufgaben mussten die Teilnehmer verschiedene feuerwehrtechnische Tätigkeiten sicher und fachgerecht vorführen. Hierzu gehörten:"
+   ],
+   [
+    "li",
+    "Halten und Rückhalten mit Brustbund und HMS,"
+   ],
+   [
+    "li",
+    "die Vornahme eines C-Strahlrohres,"
+   ],
+   [
+    "li",
+    "der Aufbau einer Verkehrsabsicherung mit Funkgruppenwechsel,"
+   ],
+   [
+    "li",
+    "sowie die Versorgung und der Transport einer verletzten Person."
+   ],
+   [
+    "p",
+    "Dabei wurde besonderer Wert auf sicheres Arbeiten, korrektes Vorgehen und die Einhaltung der geltenden Feuerwehrdienstvorschriften gelegt."
+   ],
+   [
+    "p",
+    "Realitätsnahe Gruppenaufgabe"
+   ],
+   [
+    "p",
+    "Im praktischen Teil der Gruppenaufgabe galt es, ein realistisches Einsatzszenario abzuarbeiten. Angenommen wurde ein Verkehrsunfall mit einer bewusstlosen Person. Die Teilnehmer mussten die Einsatzstelle absichern, den Brandschutz sicherstellen, die verletzte Person betreuen sowie eine Erkundung des Fahrzeugs durchführen. Dabei zeigte sich, dass die Prüflinge die im Rahmen der Ausbildung vermittelten Kenntnisse und Fertigkeiten erfolgreich in die Praxis umsetzen können."
+   ],
+   [
+    "p",
+    "Theorieprüfung erfolgreich gemeistert"
+   ],
+   [
+    "p",
+    "Den Abschluss bildete die schriftliche Theorieprüfung mit 15 Fragen aus dem Bereich der Feuerwehrgrundausbildung. Auch hier bewiesen die Teilnehmer ihr Fachwissen und konnten die gestellten Aufgaben sicher lösen."
+   ],
+   [
+    "p",
+    "Hervorragende Leistungen aller Teilnehmer"
+   ],
+   [
+    "p",
+    "Besonders erfreulich war das Ergebnis der Prüfung: Alle Teilnehmerinnen und Teilnehmer bestanden die MTA-Abschlussprüfung mit sehr guten Leistungen."
+   ],
+   [
+    "p",
+    "Als Schiedsrichter fungierten die jeweiligen Kommandanten und Ausbilder, die die Leistungen der Prüflinge bewerteten und die ordnungsgemäße Durchführung der Prüfung sicherstellten."
+   ],
+   [
+    "p",
+    "Glückwünsche und Ausblick"
+   ],
+   [
+    "p",
+    "Zum erfolgreichen Abschluss gratulierte Kreisbrandmeister Michael Roith allen Teilnehmerinnen und Teilnehmern. In seinen Grußworten betonte er die Bedeutung der MTA-Ausbildung als Grundlage für den aktiven Feuerwehrdienst und wünschte den Absolventen, künftig Verantwortung als Truppführer im Einsatzdienst zu übernehmen."
+   ],
+   [
+    "p",
+    "Mit der erfolgreich abgelegten Abschlussprüfung verfügen die Feuerwehrdienstleistenden nun zudem über die notwendige Qualifikation für den Besuch weiterführender Lehrgänge an den Staatlichen Feuerwehrschulen."
+   ],
+   [
+    "p",
+    "Dank an das Organisationsteam"
+   ],
+   [
+    "p",
+    "Ein besonderer Dank galt Wolfgang Ackermann und seinem Team, die die MTA-Abschlussprüfung vorbereitet, organisiert und durchgeführt haben. Durch ihr Engagement konnte die Prüfung reibungslos abgewickelt werden und den Teilnehmern ein professioneller Rahmen für den Abschluss ihrer Ausbildung geboten werden."
+   ],
+   [
+    "p",
+    "Der Kreisfeuerwehrverband Neustadt an der Waldnaab gratuliert allen Absolventinnen und Absolventen herzlich zur bestandenen MTA-Abschlussprüfung und wünscht ihnen für ihren weiteren Weg im Feuerwehrdienst viel Erfolg und stets eine gesunde Rückkehr von allen Einsätzen."
+   ],
+   [
+    "img",
+    "img/news/434/img001.jpg"
+   ],
+   [
+    "img",
+    "img/news/434/img002.jpg"
+   ],
+   [
+    "img",
+    "img/news/434/img003.jpg"
+   ],
+   [
+    "img",
+    "img/news/434/img004.jpg"
+   ],
+   [
+    "p",
+    "Text und Bilder: Michael Roith"
+   ]
+  ]
+ },
+ {
+  "id": "433",
+  "slug": "mta-abschlusspruefung-in-vohenstrauss-erfolgreich-absolviert",
+  "title": "MTA-Abschlussprüfung in Vohenstrauß erfolgreich absolviert",
+  "iso": "2026-08-04",
+  "date": "4. August 2026",
+  "cat": "MTA",
+  "grp": "MTA",
+  "hero_local": "img/news/433/img003_800px.jpg",
+  "blocks": [
+   [
+    "p",
+    "Vohenstrauß. Mit dem erfolgreichen Abschluss der Modularen Truppausbildung (MTA) haben mehrere Feuerwehranwärterinnen und Feuerwehranwärter einen wichtigen Meilenstein auf ihrem Weg im aktiven Feuerwehrdienst erreicht. Zur Abschlussprüfung in Vohenstrauß traten Teilnehmer aus den Feuerwehren Vohenstrauß und Oberlind an und stellten ihr erlerntes Wissen und Können unter Beweis."
+   ],
+   [
+    "p",
+    "Die Prüfung gliederte sich in drei Bereiche: Truppaufgaben, eine Gruppenaufgabe sowie einen theoretischen Wissenstest."
+   ],
+   [
+    "p",
+    "Im Bereich der Truppaufgaben mussten die Teilnehmer verschiedene praktische Fertigkeiten sicher beherrschen. Dazu gehörten das Halten und Rückhalten mittels Brustbund und HMS, die Vornahme eines C-Strahlrohres sowie der Aufbau einer Verkehrsabsicherung mit anschließendem Funkgruppenwechsel. Hierbei wurde besonderes Augenmerk auf die sichere und fachgerechte Durchführung gelegt."
+   ],
+   [
+    "p",
+    "Im Rahmen der Gruppenaufgabe galt es, einen Verkehrsunfall mit einer bewusstlosen Person abzuarbeiten. Die Prüflinge mussten dabei die Betreuung der verletzten Person sicherstellen, die Einsatzstelle gegen den fließenden Verkehr absichern, einen Brandschutz aufbauen und eine umfassende Erkundung des verunfallten Fahrzeugs durchführen. Dabei waren Teamarbeit, Kommunikation und ein strukturiertes Vorgehen gefragt."
+   ],
+   [
+    "p",
+    "Abschließend mussten die Teilnehmer einen Theorietest mit 15 Fragen aus dem Bereich der Feuerwehrgrundausbildung absolvieren. Auch hier zeigten die Prüflinge ihr fundiertes Fachwissen."
+   ],
+   [
+    "p",
+    "Das Ergebnis konnte sich sehen lassen: Alle Teilnehmer bestanden die Abschlussprüfung mit sehr guten Leistungen."
+   ],
+   [
+    "p",
+    "Die Bewertung der Truppaufgaben erfolgte durch die Kommandanten und Ausbilder der beteiligten Feuerwehren. Die Gruppenaufgabe wurde von Kreisbrandinspektor Martin Weig, Kreisbrandmeister Christian Demleitner und Kreisbrandmeister Michael Roith abgenommen."
+   ],
+   [
+    "p",
+    "Zur Prüfung waren auch zahlreiche Gäste erschienen. Bereits bei der Begrüßung sowie während der Durchführung der Prüfung zeigte Bürgermeister Uli Münchmeier seine Wertschätzung für die ehrenamtliche Arbeit der Feuerwehrangehörigen. Er dankte allen Teilnehmerinnen und Teilnehmern für ihr Engagement und ihren Einsatz für die Sicherheit der Bürgerinnen und Bürger."
+   ],
+   [
+    "p",
+    "Bei der abschließenden Verleihung der Zeugnisse gratulierten KBI Martin Weig, KBM Christian Demleitner und KBM Michael Roith den erfolgreichen Absolventen. Weig und Roith betonten die Bedeutung der nun erworbenen Qualifikation und ermutigten die neuen Einsatzkräfte, künftig Verantwortung als Truppführer im Einsatzdienst zu übernehmen. Mit dem erfolgreichen Abschluss der Modularen Truppausbildung erfüllen die Teilnehmer zudem eine wichtige Voraussetzung für weiterführende Lehrgänge an den Staatlichen Feuerwehrschulen."
+   ],
+   [
+    "p",
+    "Ein herzlicher Dank gilt allen Ausbildern, Schiedsrichtern und Verantwortlichen, die durch ihre Unterstützung und ihr Engagement eine fundierte Ausbildung und eine erfolgreiche Prüfung ermöglicht haben. Der Kreisfeuerwehrverband Neustadt an der Waldnaab gratuliert allen Absolventinnen und Absolventen herzlich zum bestandenen MTA-Abschluss und wünscht ihnen weiterhin viel Erfolg, Kameradschaft und stets eine gesunde Rückkehr von allen Einsätzen."
+   ],
+   [
+    "img",
+    "img/news/433/img001_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/433/img002_800px.jpg"
+   ],
+   [
+    "p",
+    "Text und Bilder: Michael Roith"
+   ]
+  ]
+ },
+ {
+  "id": "432",
+  "slug": "mta-zwischenpruefung-in-mantel",
+  "title": "MTA-Zwischenprüfung in Mantel",
+  "iso": "2026-08-04",
+  "date": "4. August 2026",
+  "cat": "MTA",
+  "grp": "MTA",
+  "hero_local": "img/news/432/img001_800px.jpg",
+  "blocks": [
+   [
+    "p",
+    "Erfolgreiche MTA-Zwischenprüfung im Feuerwehrgerätehaus Mantel"
+   ],
+   [
+    "p",
+    "Am 03. Juli 2026 fand im Feuerwehrgerätehaus Mantel die Zwischenprüfung der Modularen Truppausbildung (MTA) statt. Insgesamt 18 Feuerwehranwärterinnen und Feuerwehranwärter aus den Feuerwehren Grafenwöhr, Hütten, Mantel, Weiherhammer und Hannersgrün stellten sich den Anforderungen der Prüfung und bewiesen dabei ihr erlerntes Wissen sowie ihre praktischen Fähigkeiten."
+   ],
+   [
+    "p",
+    "Die Modulare Truppausbildung bildet die Grundlage für den Feuerwehrdienst in Bayern und vermittelt den Teilnehmern die wichtigsten Kenntnisse und Fertigkeiten für ihre zukünftigen Aufgaben im Einsatzgeschehen. Die Zwischenprüfung stellt dabei einen wichtigen Meilenstein auf dem Weg zur vollständigen Qualifikation dar."
+   ],
+   [
+    "p",
+    "Im praktischen Teil der Prüfung mussten die Teilnehmer ihr Können in mehreren Stationen unter Beweis stellen. So galt es zunächst, die sichere Handhabung eines Feuerlöschers zu erläutern und die wesentlichen Grundlagen eines erfolgreichen Löschangriffs mit tragbaren Feuerlöschern darzustellen. An einer weiteren Station wurden feuerwehrtechnische Knoten und Stiche geprüft. Hierzu gehörten der gestochene Mastwurf, der Zimmermannsschlag sowie der Mastwurf am Strahlrohr. Zudem mussten die Teilnehmer den Aufbau und den Betrieb eines Flutlichtstrahlers erläutern und dessen Einsatzmöglichkeiten erklären."
+   ],
+   [
+    "p",
+    "Neben den praktischen Aufgaben war auch umfangreiches theoretisches Wissen gefragt. In einer schriftlichen Prüfung beantworteten die Teilnehmer insgesamt 50 Fragen zu den Grundlagen des Feuerwehrdienstes. Dabei wurden Themen aus Ausbildung, Gerätekunde, Einsatzgrundsätzen, Unfallverhütung und den rechtlichen Grundlagen des Feuerwehrwesens abgefragt."
+   ],
+   [
+    "p",
+    "Die Prüfung wurde durch die Kommandanten und Ausbilder der beteiligten Feuerwehren abgenommen, die sich als Prüfer zur Verfügung stellten und damit einen wichtigen Beitrag zur Ausbildung des Feuerwehrnachwuchses leisteten."
+   ],
+   [
+    "p",
+    "Zu Beginn der Veranstaltung begrüßte der Erste Bürgermeister des Marktes Mantel, Richard Kammerer, die Teilnehmerinnen und Teilnehmer sowie die Prüfer. In seinem Grußwort unterstrich er die hohe Bedeutung einer qualifizierten Feuerwehrausbildung für die Sicherheit der Bevölkerung. Gleichzeitig erinnerte er an die Waldbrände der vergangenen Wochen, die zahlreiche Feuerwehren der Region stark gefordert hatten und verdeutlichten, wie wichtig gut ausgebildete Einsatzkräfte für die Bewältigung solcher Herausforderungen sind."
+   ],
+   [
+    "p",
+    "Im Anschluss an die erfolgreich abgelegte Prüfung erfolgte die Übergabe der Urkunden durch Kreisbrandrat Marco Saller und Kreisbrandinspektor Wolfgang Schwarz. Marco Saller gratulierte allen Teilnehmerinnen und Teilnehmern zu ihren guten Leistungen und hob hervor, dass sie mit dem erfolgreichen Abschluss der Zwischenprüfung nun die Voraussetzung erfüllen, Lehrgänge auf Landkreisebene zu besuchen und künftig im aktiven Einsatzdienst Verantwortung zu übernehmen."
+   ],
+   [
+    "p",
+    "Sein besonderer Dank galt Wolfgang Janner, der die Organisation der MTA-Ausbildung sowie der Zwischenprüfung übernommen hatte. Ebenso dankte er allen Ausbildern, Kommandanten und Prüfern für ihren Einsatz und ihr Engagement in der Ausbildung des Feuerwehrnachwuchses."
+   ],
+   [
+    "p",
+    "Der Kreisfeuerwehrverband Neustadt an der Waldnaab gratuliert allen Absolventinnen und Absolventen herzlich zur bestandenen MTA-Zwischenprüfung und wünscht für den weiteren Ausbildungsweg sowie den zukünftigen Feuerwehrdienst viel Erfolg und stets eine sichere Rückkehr von allen Einsätzen. 🚒"
+   ],
+   [
+    "img",
+    "img/news/432/img002_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/432/img003_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/432/img004_800px.jpg"
+   ],
+   [
+    "img",
+    "img/news/432/img005_800px.jpg"
+   ],
+   [
+    "p",
+    "Text und Bilder: Michael Roith"
+   ]
+  ]
  }
 ]

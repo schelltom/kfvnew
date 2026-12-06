@@ -885,3 +885,18 @@ dialog#lb .x{position:fixed;right:14px;top:10px;border:0;background:none;color:#
 .legal .prose p,.legal .prose li{font-size:17px}
 .draft{background:var(--signal);border:2px solid var(--ink);padding:14px 18px;font-size:15px;margin-bottom:32px}
 .legal .prose a{border-bottom:2px solid var(--signal)}
+
+/* ===== Berichte: ruhigere Überschrift, breiterer Text, Platzhalter ===== */
+.art-head h1{font-size:clamp(32px,3.7vw,56px);line-height:1;max-width:none;text-wrap:balance}
+.art{grid-template-columns:280px minmax(0,1fr);gap:56px}
+.art .prose{max-width:none}
+.art .prose p,.art .prose ul{max-width:92ch}
+.art .prose .intro{max-width:78ch}
+.newslist .th.ph{display:grid;place-items:center;background:var(--ink);color:var(--signal)}
+.newslist .th.ph b{font:700 22px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:0 12px}
+@media (max-width:600px){
+  .art-head h1{font-size:clamp(28px,8vw,34px)}
+}
+.art-head h1{max-width:min(100%,900px)}
+.facts dd{font-size:20px;overflow-wrap:anywhere}
+@media (max-width:600px){.art-head h1{max-width:none}}

@@ -179,7 +179,7 @@ write("ueber-uns.html", head("Über uns","uns") + f'''
 <ul class="fb">{fbl}</ul>
 <p style="margin-top:32px"><a class="btn ghost" href="fachbereiche.html">Alle mit Ansprechpartnern <span class="arrow"></span></a></p></div></section>
 <section class="youth"><div class="wrap"><div><div class="eyebrow" style="color:var(--ink)">Nachwuchs</div><h2 style="margin-top:18px">Kreis&shy;jugend&shy;feuer&shy;wehr</h2>
-<p>Löschen, Teamgeist, Zeltlager: Die Jugendfeuerwehren machen Kinder und Jugendliche fit.</p><a class="btn" href="jugend.html">Zur Jugend <span class="arrow"></span></a></div><figure class="youth-ph rv"><img src="img/news/451/img007_800px.jpeg" alt="Junge Feuerwehrleute nach bestandener MTA-Zwischenprüfung in Mantel" loading="lazy"></figure></div></section>
+<p>Löschen, Teamgeist, Zeltlager: Die Jugendfeuerwehren machen Kinder und Jugendliche fit.</p><a class="btn" href="jugend.html">Zur Jugend <span class="arrow"></span></a></div><figure class="youth-ph rv"><img src="img/news/451/img007_800px.jpg" alt="Junge Feuerwehrleute nach bestandener MTA-Zwischenprüfung in Mantel" loading="lazy"></figure></div></section>
 ''' + FOOT)
 
 # ---------- Verband ----------
@@ -471,6 +471,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 NEWS = json.load(open(os.path.join(OUT, "tools", "news.json"), encoding="utf-8"))
 esc = _html.escape
 SLUG = {"451":"mta-mantel","450":"grundschule-floss","449":"grundseminar-amberg","448":"erste-hilfe-grafenwoehr","447":"mta-bernstein"}
+SLUG.update({"446":"zuendfunke-lehrgangsjahr","445":"lehrgangskatalog-2027","444":"staerkemeldung-2026","443":"atemschutz-ausbildung",
+"442":"neue-koffer-fachbereich","441":"mta-abschluss-mantel","440":"ehrenzeichen-georgenberg","439":"ehrenzeichen-hammerles",
+"438":"schauuebung-altenhammer","437":"kommandantenwahl-letzau","436":"maschinistenlehrgang-ost","435":"schaumtrainer-waldthurn",
+"434":"mta-abschluss-friedersreuth","433":"mta-abschluss-vohenstrauss","432":"mta-zwischenpruefung-mantel-2"})
 for _old in ("bericht-lehrgang.html","bericht-uebung.html"):
     _p = os.path.join(OUT,_old)
     if os.path.exists(_p): os.remove(_p)
@@ -545,7 +549,8 @@ FILES = [real_article(i, a) for i, a in enumerate(NEWS)]
 rows = ""
 for a, fn in zip(NEWS, FILES):
     h = hero_of(a)
-    rows += f'<li class="rv"><a href="{fn}"><span class="th"><img src="{h}" alt="" loading="lazy"></span><span class="tx"><time>{esc(a["date"])}</time><span class="badge">{esc(a["cat"])}</span><h3>{esc(a["title"])}</h3><p>{esc(teaser(a))}</p></span><span class="go"><span class="arrow"></span></span></a></li>'
+    th = f'<span class="th"><img src="{h}" alt="" loading="lazy"></span>' if h else f'<span class="th ph"><b>{esc(a["cat"])}</b></span>'
+    rows += f'<li class="rv"><a href="{fn}">{th}<span class="tx"><time>{esc(a["date"])}</time><span class="badge">{esc(a["cat"])}</span><h3>{esc(a["title"])}</h3><p>{esc(teaser(a))}</p></span><span class="go"><span class="arrow"></span></span></a></li>'
 write("neuigkeiten.html", head("Neuigkeiten","news") + pagehead("Neuig&shy;keiten",['<a href="index.html">Start</a>',"Neuigkeiten"],"Aus den Fachbereichen und den Feuerwehren im Landkreis.") + f'<section class="pad"><div class="wrap"><ul class="newslist">{rows}</ul></div></section>' + FOOT)
 
 # Startseite: 3 neueste mit Bild
@@ -559,7 +564,7 @@ open(_f, "w").write(_h2)
 write("termine.html", head("Termine","termine") + pagehead("Termine",['<a href="index.html">Start</a>',"Termine"],"Ausbildung, Versammlungen, Feste und Verbandstermine – aus dem Kalender des KFV.") + '''
 <section class="pad"><div class="wrap">
 <div class="cal" id="cal"><noscript>Bitte JavaScript aktivieren, um den Kalender zu sehen.</noscript></div>
-<p class="note-muster" style="margin-top:28px">Die Termine stammen aus dem öffentlichen Kalender auf kfv-neustadt.de (Stand: Dezember 2026).</p>
+<p class="note-muster" style="margin-top:28px">Die Termine stammen aus dem öffentlichen Kalender auf kfv-neustadt.de (Stand: Dezember 2026). Einträge mit „Beispiel:“ sind Platzhalter für den Prototyp.</p>
 </div></section>
 <script src="js/events.js"></script>
 ''' + FOOT)
